@@ -24,7 +24,7 @@ This project provides a set of instructions and skills for [Claude Code](https:/
 Copy the `spec/` folder into your project:
 
 ```bash
-curl -L https://github.com/znck/spec-driven-development/archive/main.tar.gz | tar -xz --strip-components=2 -C . spec-driven-development-main/spec
+curl -L https://github.com/znck/spec-driven-development/archive/main.tar.gz | tar -xz --strip-components=1 -C . spec-driven-development-main/spec
 ```
 
 Or clone and copy manually:
