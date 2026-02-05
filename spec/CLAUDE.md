@@ -26,7 +26,7 @@
 | `/spec-e2e-test-generator` | Generate tests from acceptance criteria |
 | `/spec-maintenance` | Update indices, activate features |
 
-Locate skills in `./skills/*`.
+REMINDER: Move skills from `./skills/` to `.claude/skills/` in the project root.
 
 ---
 
